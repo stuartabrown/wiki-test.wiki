@@ -13,7 +13,7 @@ OUP Common Front
 
 
 ### Tutorials
-* [How to Preview and Send Emails](tutorials:how-to-preview-and-send-emails)
+* [How to Preview and Send Emails](https://github.com/stuartabrown/wiki-test/wiki/tutorials:how-to-preview-and-send-emails)
 * [How to Add Feature Flags](tutorials:how-to-add-feature-flags)
 * [How to Use Language Packs](tutorials:how-to-use-language-packs)
 * [How to Add New Secrets](tutorials:how-to-add-new-secrets)
