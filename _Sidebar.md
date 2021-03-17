@@ -11,6 +11,7 @@
   * [projects:LTI Capability](./projects:LTI-Capability)
   * [projects:certification Verification Tool](./projects:certification-Verification-Tool)
   * [testing: eps testing practices](./testing: eps-testing-practices)
+  * [tutorials:add wiki page](./tutorials:add-wiki-page)
   * [tutorials:how to add feature flags](./tutorials:how-to-add-feature-flags)
   * [tutorials:how to add new secrets](./tutorials:how-to-add-new-secrets)
   * [tutorials:how to embed an oup view](./tutorials:how-to-embed-an-oup-view)
