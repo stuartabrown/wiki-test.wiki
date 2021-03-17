@@ -9,7 +9,7 @@ OUP Common Front
 * [Slack](oup-eps.slack.com)
 * [Confluence](https://oupagile.atlassian.net/wiki/spaces/EPS/pages)
 * [Style Guide]
-* [EAC API Catalog](https://github.com/stuartabrown/wiki-test/wiki/apis: eac-api-catalogue)
+* [EAC API Catalog](https://github.com/stuartabrown/wiki-test/wiki/apis:eac-api-catalogue)
 
 
 ### Tutorials
