@@ -1,0 +1,3 @@
+These feature files are kept separate from the `/test` folder and
+ the (extensive) original BAE CES feature files for now, because those are typically
+ just scenarios without rules, and need some TLC before they can be used.
