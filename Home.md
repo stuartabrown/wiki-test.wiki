@@ -1,6 +1,6 @@
 # OUP Common Front-End Framework
 
-This repo contains the shared OUP front-end code built originally for "CES"
+sidebar test This repo contains the shared OUP front-end code built originally for "CES"
  and now being used as the foundation for "EPS" educational platform development
  across projects and divisions.
 
@@ -14,7 +14,7 @@ OUP typically operates under a project model but this codebase deploys as a sing
 
 ## Feature branches
 
-When a developer on the "ces" project creates a feature branch, 
+When a developer on the "ces" project creates a feature branch,
  this should be in the format:
 
     feature/ces/{feature-name}
