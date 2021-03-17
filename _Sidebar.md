@@ -36,7 +36,7 @@ OUP Common Front
 
 ### Projects
 * [Certification Verification Tool](https://github.com/stuartabrown/wiki-test/wiki/projects:certification-Verification-Tool)
-* [ELT Hub](projects:ELT-Hub)
+* [ELT Hub](https://github.com/stuartabrown/wiki-test/wiki/projects:ELT-Hub)
 * [LTI Capability] (https://github.com/stuartabrown/wiki-test/wiki/projects:LTI-Capability)
 
 ### Misc
