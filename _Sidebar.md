@@ -3,7 +3,7 @@
 OUP Common Front
 =====================
 
-- [[Home]] (Home)
+- [[Home]]
 
 ### Help
 * [Slack](oup-eps.slack.com)
@@ -14,30 +14,30 @@ OUP Common Front
 
 ### Tutorials
 * [How to Preview and Send Emails](https://github.com/stuartabrown/wiki-test/wiki/tutorials:how-to-preview-and-send-emails)
-* [How to Add Feature Flags](tutorials:how-to-add-feature-flags)
-* [How to Use Language Packs](tutorials:how-to-use-language-packs)
-* [How to Add New Secrets](tutorials:how-to-add-new-secrets)
-* [How to Embed an OUP View](tutorials:how-to-embed-an-oup-view)
-* [How to Use SSO and APIs](tutorials:how-to-use-sso-and-apis)
-* [System Integration using Authenticate API](tutorials:system-integration-using-authenticate-api)
+* [How to Add Feature Flags](https://github.com/stuartabrown/wiki-test/wiki/tutorials:how-to-add-feature-flags)
+* [How to Use Language Packs](https://github.com/stuartabrown/wiki-test/wiki/tutorials:how-to-use-language-packs)
+* [How to Add New Secrets](https://github.com/stuartabrown/wiki-test/wiki/tutorials:how-to-add-new-secrets)
+* [How to Embed an OUP View](https://github.com/stuartabrown/wiki-test/wiki/tutorials:how-to-embed-an-oup-view)
+* [How to Use SSO and APIs](https://github.com/stuartabrown/wiki-test/wiki/tutorials:how-to-use-sso-and-apis)
+* [System Integration using Authenticate API](https://github.com/stuartabrown/wiki-test/wiki/tutorials:system-integration-using-authenticate-api)
 
 
-### [Development]
-* [Docker](development:docker)
-* [Email Queue](development:email-queue-with-consumer-and-worker)
-* [Git Commit Messages](development:git-commit-messages)
-* [How API Keys are Used](development:how-are-api-keys-used)
+### Development
+* [Docker](https://github.com/stuartabrown/wiki-test/wiki/development:docker)
+* [Email Queue](https://github.com/stuartabrown/wiki-test/wiki/development:email-queue-with-consumer-and-worker)
+* [Git Commit Messages](https://github.com/stuartabrown/wiki-test/wiki/development:git-commit-messages)
+* [How API Keys are Used](https://github.com/stuartabrown/wiki-test/wiki/development:how-are-api-keys-used)
 
-### [Testing]
-* [Testing Practices](testing:eps-testing-practices)
+### Testing
+* [Testing Practices](https://github.com/stuartabrown/wiki-test/wiki/testing:eps-testing-practices)
 
-### [Builds]
-* [How to Release Builds](builds:how-to-release-builds)
+### Builds
+* [How to Release Builds](https://github.com/stuartabrown/wiki-test/wiki/builds:how-to-release-builds)
 
-### [Projects]
-* [Certification Verification Tool](projects:certification-Verification-Tool)
+### Projects
+* [Certification Verification Tool](https://github.com/stuartabrown/wiki-test/wiki/projects:certification-Verification-Tool)
 * [ELT Hub](projects:ELT-Hub)
-* [LTI Capability] (projects:LTI-Capability)
+* [LTI Capability] (https://github.com/stuartabrown/wiki-test/wiki/projects:LTI-Capability)
 
-### [Misc]
-* [DD-Sprint-1-API-Assumptions](DD-Sprint-1-API-Assumptions)
+### Misc
+* [DD-Sprint-1-API-Assumptions](https://github.com/stuartabrown/wiki-test/wiki/DD-Sprint-1-API-Assumptions)
